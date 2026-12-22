@@ -174,6 +174,4 @@ schema; the deck type only affects key layout and where the reply strip lives.
 
 ## License
 
-**PolyForm Noncommercial** — personal, hobby, educational, research, and
-nonprofit use is free. **Commercial use requires a separate paid license** —
-contact the copyright holder. See [LICENSE](LICENSE) for the full terms.
+MITNC-1.0 (MIT + No Claude) - see [LICENSE](LICENSE).
